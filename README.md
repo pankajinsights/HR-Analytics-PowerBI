@@ -15,7 +15,6 @@ the top help users explore different parts of the organization.
 
 Add your Power BI dashboard screenshot to this repository and name it
 `HR_Analytics_Dashboard.png`. Then the preview below will appear on
-GitHub.![HR Analytics Dashboard](HR_Analytics_Dashboard.png)
 ![HR Analytics Dashboard](HR_Analytics_Dashboard.png)
 
 ## Key Dashboard Metrics
