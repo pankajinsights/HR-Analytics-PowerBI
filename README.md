@@ -1,15 +1,4 @@
-# HR Analytics Dashboard \| Power BI
 
-## Project Overview
-
-This project is an interactive HR Analytics dashboard built in
-**Microsoft Power BI**. It explores employee information and attrition
-patterns to make HR data easier to understand.
-
-The dashboard brings key HR metrics and visual analysis into one place,
-including employee count, attrition rate, age groups, education
-background, salary slabs, gender and job roles. Department buttons at
-the top help users explore different parts of the organization.
 
 ## Dashboard Preview
 
@@ -17,69 +6,67 @@ Add your Power BI dashboard screenshot to this repository and name it
 `HR_Analytics_Dashboard.png`. Then the preview below will appear on
 ![HR Analytics Dashboard](HR_Analytics_Dashboard.png)
 
+# HR Analytics Dashboard | Power BI
+
+## Project Overview
+
+This project is an interactive HR Analytics Dashboard built using **Microsoft Power BI**. The main goal of this project is to understand employee data and identify patterns in employee attrition.
+
+The dashboard presents important HR metrics and visualizations related to employee count, attrition rate, age groups, education, salary, gender and job roles.
+
+## Dashboard Preview
+
+![HR Analytics Dashboard](HR_Analytics_Dashboard.png)
+
 ## Key Dashboard Metrics
 
-The following values are visible in the dashboard screenshot shared for
-this project:
+The dashboard provides an overview of employee data through the following KPIs:
 
-  Metric                       Displayed value
-  -------------------------- -----------------
-  Employee Count                           920
-  Attrition Count                          127
-  Attrition Rate                         13.8%
-  Average Age                            37.03
-  Average Monthly Income                 6.31K
-  Average Years at Company                6.91
+| Metric | Value |
+|---|---:|
+| Employee Count | 920 |
+| Attrition Count | 127 |
+| Attrition Rate | 13.8% |
+| Average Age | 37.03 |
+| Average Monthly Income | 6.31K |
+| Average Years at Company | 6.91 |
 
-*Note: These are the values shown in the supplied dashboard view. They
-may change when department selections or other report filters are
-changed.*
+*Note: These values are based on the dashboard screenshot. They may change when department selections or report filters are applied.*
 
 ## Key Insights
 
--   **Age group:** The 26--35 age group has the highest attrition count
-    in the displayed age chart, with 64 employees.
--   **Salary slab:** The `Upto 5k` salary slab accounts for the largest
-    displayed attrition count (105).
--   **Education field:** Life Sciences represents the largest share in
-    the education-wise attrition chart (about 46%), followed by Medical
-    (33%).
--   **Gender:** The displayed gender chart shows 84 male and 36 female
-    attrition cases.
--   **Job role:** Laboratory Technicians (60) and Research
-    Scientists (44) have the highest displayed attrition counts among
-    the job roles shown.
+1. **Age Group:** Employees aged 26–35 have the highest attrition count, with 64 employees.
+2. **Salary Analysis:** The Upto 5K salary group has the highest attrition count, with 105 employees.
+3. **Education:** Life Sciences accounts for approximately 46% of attrition by education, followed by Medical at 33%.
+4. **Gender:** The dashboard displays 84 male and 36 female attrition cases.
+5. **Job Role:** Laboratory Technicians (60) and Research Scientists (44) have the highest attrition counts among the displayed job roles.
 
-These patterns can help HR teams decide where to investigate further.
-They show associations in this dataset and do not, by themselves,
-explain why an employee leaves.
+These insights help identify employee groups where HR teams may want to investigate attrition further.
 
-## Tools and Skills
+## Tools & Technologies
 
--   Microsoft Power BI
--   Power Query (data preparation, if used in the report)
--   Data visualization
--   HR analytics
--   Employee attrition analysis
--   KPI reporting and interactive filtering
+- Microsoft Power BI
+- Microsoft Excel
+- CSV Dataset
+- Data Visualization
+- HR Analytics
+- Employee Attrition Analysis
 
 ## Dashboard Features
 
--   KPI cards for employee count, attrition count, attrition rate and
-    average employee metrics
--   Attrition analysis by gender
--   Attrition analysis by education field
--   Attrition analysis by age group
--   Attrition analysis by salary slab
--   Attrition analysis by years at company
--   Attrition analysis by job role
--   Department-based navigation/filtering
+- Interactive KPI Cards
+- Employee Attrition Analysis
+- Gender-wise Attrition Analysis
+- Age Group Analysis
+- Education-wise Attrition Analysis
+- Salary Slab Analysis
+- Job Role Analysis
+- Years at Company Analysis
+- Department-based Filtering
 
-## Repository Files
+## Repository Structure
 
-Suggested repository structure:
-
-``` text
+```text
 HR-Analytics-PowerBI/
 │
 ├── HR_Analytics_Dashboard.png
@@ -88,40 +75,28 @@ HR-Analytics-PowerBI/
 └── README.md
 ```
 
--   `HR_Analytics_Dashboard.png` --- screenshot of the dashboard.
--   `HR_Analytics.csv` --- source dataset used for analysis.
--   `HR_Analytics.pbix` --- Power BI report file. Add this file before
-    uploading if you have saved the report.
--   `README.md` --- project documentation.
+## Dataset Information
 
-## Dataset Note
+The project uses an HR Analytics CSV dataset containing 1,480 rows and 38 columns, with 1,470 distinct employee IDs.
 
-The CSV file supplied with this project contains **1,480 rows** and **38
-columns**, with **1,470 distinct EmpID values**. The dashboard
-screenshot displays 920 employees. The CSV totals and the screenshot
-KPIs therefore should not be presented as if they are the same
-unfiltered total. Check the report's filters and data preparation steps
-if you want to reconcile these figures before publishing.
+The dashboard displays 920 employees. The dataset row count and dashboard employee count are different, so the report filters and data preparation should be checked when interpreting the figures.
 
 ## What I Learned
 
-While working on this project, I practised presenting HR data through
-KPI cards and charts, comparing attrition across employee groups, and
-arranging multiple visuals into a single dashboard. The project helped
-me understand how Power BI can turn employee data into information that
-is easier to explore.
+While working on this project, I learned how to create an interactive dashboard using Power BI. I practised creating KPI cards, working with different charts, comparing employee groups and presenting data in a clear and meaningful way.
 
-## How to View
+This project also helped me understand how data visualization can support HR teams in exploring employee attrition patterns.
 
-1.  Download or clone this repository.
-2.  Open `HR_Analytics.pbix` using Microsoft Power BI Desktop.
-3.  If Power BI asks for the data source, point it to
-    `HR_Analytics.csv`.
-4.  Use the department selections and report filters to explore the
-    dashboard.
+## How to View the Project
 
-------------------------------------------------------------------------
+1. Download or clone this GitHub repository.
+2. Open `HR_Analytics.pbix` in Microsoft Power BI Desktop.
+3. If required, connect the report to `HR_Analytics.csv`.
+4. Explore the dashboard using department selections and filters.
 
-**Project:** HR Analytics Dashboard\
-**Tool:** Microsoft Power BI\
-**Author:** Pankaj Kumar Vishwakarma
+---
+
+**Project:** HR Analytics Dashboard  
+**Category:** Data Analytics  
+**Tool:** Microsoft Power BI  
+**Created by:** Pankaj Kumar Vishwakarma
