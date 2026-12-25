@@ -99,8 +99,9 @@ Open HR_Analytics.pbix in Microsoft Power BI Desktop.
 If required, connect the report to HR_Analytics.csv.
 
 Explore the dashboard using department selections and filters.
-
-Project: HR Analytics Dashboard
-Category: Data Analytics
-Tool: Microsoft Power BI
-Created by: Pankaj Kumar Vishwakarma
+| Project Details | Information |
+|---|---|
+| **Project** | HR Analytics Dashboard |
+| **Category** | Data Analytics |
+| **Tool** | Microsoft Power BI |
+| **Created by** | Pankaj Kumar Vishwakarma |
