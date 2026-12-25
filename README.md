@@ -86,4 +86,21 @@ The dashboard displays 920 employees. The dataset row count and dashboard employ
 
 ## What I Learned
 
-While working on this project, I learned how to create an interactive dashboard using Power BI. I practised creating KPI cards, working
+While working on this project, I learned how to create an interactive dashboard using Power BI. I practised creating KPI cards, working with different charts, comparing employee groups and presenting data in a clear and meaningful way.
+
+This project also helped me understand how data visualization can support HR teams in exploring employee attrition patterns.
+
+How to View the Project
+
+Download or clone this GitHub repository.
+
+Open HR_Analytics.pbix in Microsoft Power BI Desktop.
+
+If required, connect the report to HR_Analytics.csv.
+
+Explore the dashboard using department selections and filters.
+
+Project: HR Analytics Dashboard
+Category: Data Analytics
+Tool: Microsoft Power BI
+Created by: Pankaj Kumar Vishwakarma
