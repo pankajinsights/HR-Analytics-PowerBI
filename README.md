@@ -56,12 +56,23 @@ These insights help identify employee groups where HR teams may want to investig
 - Years at Company Analysis
 - Department-based Filtering
 
+## Reusable Power BI Dashboard Background
+
+A reusable blue-green gradient background is included in this repository. It can be downloaded and used as a background for future Power BI dashboards.
+
+**Background Preview:**
+
+![Power BI Dashboard Background](PowerBI_Dashboard_Background.png)
+
+**File:** `PowerBI_Dashboard_Background.png`
+
 ## Repository Structure
 
 ```text
 HR-Analytics-PowerBI/
 │
 ├── HR_Analytics_Dashboard.png
+├── PowerBI_Dashboard_Background.png
 ├── HR_Analytics.csv
 ├── HR_Analytics.pbix
 └── README.md
@@ -75,20 +86,4 @@ The dashboard displays 920 employees. The dataset row count and dashboard employ
 
 ## What I Learned
 
-While working on this project, I learned how to create an interactive dashboard using Power BI. I practised creating KPI cards, working with different charts, comparing employee groups and presenting data in a clear and meaningful way.
-
-This project also helped me understand how data visualization can support HR teams in exploring employee attrition patterns.
-
-## How to View the Project
-
-1. Download or clone this GitHub repository.
-2. Open `HR_Analytics.pbix` in Microsoft Power BI Desktop.
-3. If required, connect the report to `HR_Analytics.csv`.
-4. Explore the dashboard using department selections and filters.
-
----
-
-**Project:** HR Analytics Dashboard  
-**Category:** Data Analytics  
-**Tool:** Microsoft Power BI  
-**Created by:** Pankaj Kumar Vishwakarma
+While working on this project, I learned how to create an interactive dashboard using Power BI. I practised creating KPI cards, working
